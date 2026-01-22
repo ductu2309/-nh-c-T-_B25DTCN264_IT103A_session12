@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header{
+    background-color: blueviolet;
+    height: 10px;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.head-left{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo{
+
+}
+.navbar{
+
+}
+.head-right{
+
+}
+.list-cource{
+
+}
+.cource-item{
+
+}
+/* Responsive mobile */
+@media screen and (max-width: 480px) {
+  body {
+    background-color: aqua;
+  }
+}
+
+/* Responsive tablet */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  body {
+    background-color: yellow;
+  }
+}
+
+/* Responsive desktop small */
+@media screen and (min-width: 769px) and (max-width: 1279px) {
+  body {
+    background-color: blue;
+  }
+}
+
+/* Responsive  */
+@media screen and (min-width: 1280px) {
+  body {
+    background-color: gray;
+  }
+}
